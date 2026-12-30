@@ -1,0 +1,50 @@
+# Surajya AI — Runtime & Package Requirements
+# Note: Surajya AI is a Node.js + TypeScript full-stack web & PWA application
+# (primary manifest: ../package.json). This requirements.txt lists exact
+# system runtime versions, NPM runtime dependencies, and dev tooling.
+
+# === System Runtime ===
+node>=22.18.0
+npm>=10.0.0
+
+# === Core Backend & Full-Stack Dependencies ===
+express==4.21.2
+dotenv==17.2.3
+multer==2.5.0
+csv-parse==7.0.3
+papaparse==5.7.1
+
+# === AI, Vector RAG & Observability ===
+@google/genai==3.7.0
+@supabase/supabase-js==2.120.0
+@langfuse/client==6.2.0
+@langfuse/otel==6.2.0
+@langfuse/tracing==6.2.0
+@opentelemetry/api==1.9.0
+@opentelemetry/sdk-node==0.223.2
+
+# === Frontend UI, Mapping & PWA ===
+react==19.0.1
+react-dom==19.0.1
+leaflet==1.9.4
+react-leaflet==5.0.0
+lucide-react==0.546.0
+motion==12.23.24
+vite==8.3.0
+vite-plugin-pwa==2.0.0
+@vitejs/plugin-react==6.1.1
+@tailwindcss/vite==4.3.3
+
+# === TypeScript & Build DevDependencies ===
+typescript==7.0.2
+tsx==4.21.0
+tailwindcss==4.3.3
+autoprefixer==10.4.21
+esbuild==0.28.0
+@types/express==4.17.21
+@types/leaflet==1.9.23
+@types/multer==2.3.0
+@types/node==22.14.0
+@types/papaparse==5.5.2
+@types/react==19.3.0
+@types/react-dom==19.3.0

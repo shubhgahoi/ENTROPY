@@ -1,0 +1,4 @@
+field_id,field_name,prompt,type,category_id,department_id,required,sensitive,pii,visible,constraint
+affected_sites,Affected Sites Count,How many households shops or sites are impacted?,number,CAT-ROAD-01,DEPT-ROAD,true,false,false,true,min=1;max=5000
+water_outage_hours,Water Outage Duration (Hours),Approximate hours without water supply,number,CAT-WATER-01,DEPT-WATER,false,false,false,true,min=1;max=720
+transformer_pole_tag,Transformer / Pole Reference,Nearest MSEDCL pole or transformer ID if visible,text,CAT-ELEC-01,DEPT-ELEC,false,false,false,true,max_length=80

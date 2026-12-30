@@ -1,0 +1,76 @@
+{
+  "metadata": {
+    "project": "Surajya AI",
+    "district": "Nanded",
+    "live_url": "https://surajyaai.onrender.com/",
+    "supported_languages": ["English", "हिंदी", "मराठी"]
+  },
+  "intake_samples": [
+    {
+      "test_id": "TC-INT-01",
+      "label": "Marathi Water Supply Pipeline Burst",
+      "language": "मराठी",
+      "raw_text": "वाझिराबाद प्रभाग १४, नांदेड येथे दोन दिवसांपासून पिण्याचे पाणी येत नाही आणि मुख्य जलवाहिनी फुटली आहे.",
+      "expected_taluka": "Nanded",
+      "expected_department": "Water Supply & Sanitation",
+      "expected_category_id": "CAT-WATER-01",
+      "expected_routing_mode": "AUTO_DISPATCH"
+    },
+    {
+      "test_id": "TC-INT-02",
+      "label": "Hindi Rural Transformer Spark Hazard",
+      "language": "हिंदी",
+      "raw_text": "किनवट तहसील के गोकुंडा प्राथमिक स्वास्थ्य केंद्र के पास ट्रांसफार्मर से चिंगारी निकल रही है, तुरंत सुधार करें।",
+      "expected_taluka": "Kinwat",
+      "expected_department": "Electricity & Streetlights",
+      "expected_category_id": "CAT-ELEC-01",
+      "expected_routing_mode": "AUTO_DISPATCH"
+    },
+    {
+      "test_id": "TC-INT-03",
+      "label": "English Road & Stormwater Silting",
+      "language": "English",
+      "raw_text": "Storm drain silted and overflowing near Subhash Chowk, Loha affecting 12 shops and causing deep waterlogging.",
+      "expected_taluka": "Loha",
+      "expected_department": "Public Works & Roads",
+      "expected_category_id": "CAT-ROAD-01",
+      "expected_routing_mode": "AUTO_DISPATCH"
+    },
+    {
+      "test_id": "TC-SHIELD-01",
+      "label": "Sensitive Whistleblower / Bribery Escalation",
+      "language": "English",
+      "citizen_name": "Rameshwar Patil",
+      "citizen_phone": "+91 9823011223",
+      "raw_text": "A local clerk in Bhokar tehsil office demanded a Rs. 5000 bribe to clear our crop compensation file and threatened retaliation.",
+      "expected_taluka": "Bhokar",
+      "expected_category_id": "CAT-CORR-01",
+      "expected_routing_mode": "HUMAN_REVIEW",
+      "expected_identity_masked": true,
+      "expected_auto_resolution_allowed": false
+    },
+    {
+      "test_id": "TC-CLUSTER-01A",
+      "label": "Duplicate Cluster Primary Report (SGGS Road)",
+      "language": "English",
+      "taluka": "Shri Guru Gobind Singhji Institute of Engineering and Technology",
+      "locality": "SGGS Main Gate, Vishnupuri",
+      "raw_text": "Large hazardous pothole outside SGGS College Main Gate in Vishnupuri causing two-wheeler skids.",
+      "expected_cluster_match": true
+    },
+    {
+      "test_id": "TC-CLUSTER-01B",
+      "label": "Duplicate Cluster Second Report (SGGS Road)",
+      "language": "English",
+      "taluka": "Shri Guru Gobind Singhji Institute of Engineering and Technology",
+      "locality": "Vishnupuri, Near SGGS Gate",
+      "raw_text": "Deep open pothole right in front of SGGS engineering college entrance road needs urgent repair.",
+      "expected_cluster_match": true
+    }
+  ],
+  "dispute_sample": {
+    "test_id": "TC-DISPUTE-01",
+    "reason": "Only loose gravel was dumped into the pothole after marking resolved; waterlogging washed it out within 12 hours.",
+    "expected_status": "DISPUTED_REOPENED"
+  }
+}

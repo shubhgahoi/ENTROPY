@@ -1,0 +1,4 @@
+id,category_id,taluka,department_id,sla_days,escalation_hours,require_review,auto_resolution_allowed,evidence_mode,required_fields,notes
+LR-KINWAT-ELEC,CAT-ELEC-01,Kinwat,DEPT-ELEC,1,4|10,true,false,before_after,affected_sites,Tribal belt transformer faults require officer review & before/after photo proof
+LR-SGGS-ROAD,CAT-ROAD-01,Shri Guru Gobind Singhji Institute of Engineering and Technology,DEPT-ROAD,2,12|24,false,true,before_after,affected_sites,Campus approach road priority pothole SLA
+LR-NANDED-WATER,CAT-WATER-01,Nanded,DEPT-WATER,1,8|18,false,true,before_after,,Urban municipal water emergency SLA override

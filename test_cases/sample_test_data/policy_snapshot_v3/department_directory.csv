@@ -1,0 +1,7 @@
+department_id,department_name,taluka,officer_name,officer_email,officer_phone,supervisor_name,supervisor_phone,mock_webhook_id,escalation_hours
+DEPT-WATER,Water Supply & Sanitation,ALL,Er. Ramesh Kulkarni (EE Water),water.nanded@surajya.gov.in,+91 2462 235101,District Water Control,+91 2462 235001,wh-nanded-water,12|24
+DEPT-ROAD,Public Works & Roads,ALL,Er. Prakash Deshmukh (EE PWD),pwd.nanded@surajya.gov.in,+91 2462 235102,Superintending Engineer PWD,+91 2462 235002,wh-nanded-roads,24|48
+DEPT-ELEC,Electricity & Streetlights,ALL,Er. Snehal Joshi (MSEDCL Nodal),elec.nanded@surajya.gov.in,+91 2462 235103,Chief Engineer MSEDCL Nanded,+91 2462 235003,wh-nanded-electricity,6|12
+DEPT-HEALTH,Health & Hygiene,ALL,Dr. Anand Shinde (DHO Nanded),health.nanded@surajya.gov.in,+91 2462 235104,District Civil Surgeon,+91 2462 235004,wh-nanded-health,12|24
+DEPT-REV,Revenue & Land Records,ALL,Shri Vivek Chavan (RDC Nanded),revenue.nanded@surajya.gov.in,+91 2462 235105,District Collector Nanded,+91 2462 235005,wh-nanded-revenue,12|24
+DEPT-AGRI,Agriculture & Irrigation,ALL,Smt. Kavita Patil (DSA Nanded),agri.nanded@surajya.gov.in,+91 2462 235106,Joint Director Agriculture,+91 2462 235006,wh-nanded-agri,18|36

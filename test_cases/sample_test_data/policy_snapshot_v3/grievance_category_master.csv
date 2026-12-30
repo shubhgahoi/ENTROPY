@@ -1,0 +1,8 @@
+category_id,category_name,responsible_department_id,sla_days,escalation_hours,sensitive,identity_hiding,auto_resolution_allowed,policy_note
+CAT-WATER-01,Drinking Water Supply & Pipeline Leakage,DEPT-WATER,2,12|24,false,false,true,Standard urban/rural drinking water pipeline restoration
+CAT-ROAD-01,Potholes Road Damage & Stormwater Drain,DEPT-ROAD,3,24|48,false,false,true,Monsoon road & drain clearance SLA tightened to 3 days
+CAT-ELEC-01,Transformer Fault Live Wire & Streetlights,DEPT-ELEC,1,6|12,false,false,true,Priority electrical safety dispatch
+CAT-HEALTH-01,Sanitation Waste & Primary Health Hygiene,DEPT-HEALTH,2,12|24,false,false,true,Waste clearance and PHC hygiene
+CAT-REV-01,Revenue Records & Public Grievances,DEPT-REV,5,24|48,false,false,true,Land record and tehsil services
+CAT-AGRI-01,Agriculture & Canal Irrigation,DEPT-AGRI,3,18|36,false,false,true,Canal distributary and crop damage assessment
+CAT-CORR-01,Bribery Official Misconduct & Harassment,DEPT-REV,1,6|12,true,true,false,Mandatory Identity Shield and Human Review gate

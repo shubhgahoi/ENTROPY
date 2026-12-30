@@ -1,0 +1,6 @@
+{
+  "name": "Surajya AI",
+  "description": "Civic Agentic Grievance Redressal platform for Nanded district with conversational intake, officer SLA command center, and GIS taluka analytics.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

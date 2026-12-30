@@ -1,0 +1,37 @@
+{
+  "id": "/",
+  "name": "Surajya AI — Civic Agentic Grievance Redressal",
+  "short_name": "Surajya AI",
+  "description": "Civic Agentic Grievance Redressal platform for Nanded District with AI triage, SLA watchdog, and GIS taluka analytics.",
+  "theme_color": "#050507",
+  "background_color": "#050507",
+  "display": "standalone",
+  "start_url": "/",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://surajya-ai.onrender.com/sitemap.xml
